@@ -8,6 +8,6 @@ Currentclub = Guwahati Town Club
 Clubnumber = 13
 youthyears1 = 2020–2021
 youthclubs1 = NorthEast United FC Reserves and Academy
-caps1 = 0
-goals1 = 0
+caps = 0
+goals = 0
 }}
