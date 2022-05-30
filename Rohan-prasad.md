@@ -14,9 +14,18 @@ height = 5.9ft
 
 
 position = Goalkeeper
+
+
 Currentclub = Guwahati Town Club
+
+
 Clubnumber = 13
-youthyears1 = 2020–2021
-youthclubs1 = NorthEast United FC Reserves and Academy
-caps = 0
-goals = 0
+
+
+youthyears = 2020–2021
+
+
+youthclubs = NorthEast United FC Reserves and Academy
+
+
+
