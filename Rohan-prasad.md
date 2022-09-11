@@ -1,4 +1,4 @@
-****Rohan Prasad**** born(21 May 2003) is an indian Professional Footballer who plays as a Goalkeeper For Guwahati Town club.
+****Rohan Prasad**** born(21 May 2003) is an indian Professional Footballer who plays as a Goalkeeper For SAI Guwahati.
 
 
 
@@ -19,16 +19,12 @@ Height-5.9ft
 Position-Goalkeeper
 
 
-Currentclub-Guwahati Town Club
+Currentclub-SAI Guwahati 
 
 
 Clubnumber-13
 
 
-youthyears-2020–2021
-
-
-youthclubs-NorthEast United FC Reserves and Academy
 
 
 
